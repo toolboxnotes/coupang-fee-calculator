@@ -29,4 +29,4 @@
 
 - 쿠팡 공식 자료만 사용합니다 (marketplace.coupang.com, cloud.mkt.coupang.com, wing.coupang.com).
 - Wing 요금표는 판매자 로그인 후 화면에서 확인한 값입니다. 요금은 바뀔 수 있으니 Wing 공지사항을 확인하세요.
-- 모든 로켓그로스 비용은 **VAT 별도**입니다 (반출 배송 서비스만 VAT 포함).
+- 판매 수수료와 모든 로켓그로스 비용은 **VAT 별도**입니다 (반출 배송 서비스만 VAT 포함).
