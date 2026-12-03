@@ -6,12 +6,15 @@
 쿠팡 판매가·원가·상품 크기를 넣으면 **판매 수수료 + 입출고비 + 배송비 + 보관비 + 반품비**를 빼고
 개당 순이익·이익률·손익분기 광고비를 보여주는 계산기입니다.
 
-## 상태
+## 상태 (2026-12-03)
 
 - [x] 공식 자료 수집 (`docs/official-sources.md`)
 - [x] 쿠팡 Wing 로그인 후 입출고/배송 비용 표 수집 (`data/`)
-- [x] 계산 로직 · 화면: [toolboxnotes/toolbox-notes](https://github.com/toolboxnotes/toolbox-notes)의 `src/lib/coupang-calc/`, `src/components/tools/CoupangCalculator.svelte`
-  (공개 주소: https://toolboxnotes.com/ko/tools/coupang-fee-calculator/)
+- [x] 계산 로직 · 화면: [toolboxnotes/toolbox-notes](https://github.com/toolboxnotes/toolbox-notes)에 구현, 2026-12-03 공개
+  - 공개 주소: https://toolboxnotes.com/ko/tools/coupang-fee-calculator/ (영어 `/en/…`)
+  - **진행 상황·코드 위치·요금 갱신 방법·할 일**은 toolbox-notes의 [`docs/notes/coupang-fee-calculator.md`](https://github.com/toolboxnotes/toolbox-notes/blob/main/docs/notes/coupang-fee-calculator.md)에 한곳으로 정리합니다.
+- [ ] 반품 회수비 프로모션 요금표 수집 (지금 계산기는 정상가 배송비로 보수적으로 계산)
+- [ ] 2027-01-31 프로모션 종료 뒤 요금 다시 수집
 
 ## 폴더
 
